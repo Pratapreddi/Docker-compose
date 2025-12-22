@@ -1,23 +1,3 @@
-cd
-passwd
-exit
-sudo hostnamectl set-hostname server
-hostname
-hostnamectl
-sudo nano /etc/hosts
-clear
-ls
-sudo dnf update
-dnf install httpd -y
-ls
-pwd
-cd /var
-ls
-cd www
-cd html
-ls
-vi index.html
-systemctl enable httpd
 systemctl status httpd
 systemctl start httpd
 systemctl status httpd
@@ -995,4 +975,26 @@ git commit -m "Add the all files"
 git init
 git branch -M main
 git remote add origin https://github.com/Pratapreddi/Docker-Compose.git
+git push -u origin main
+ls
+git init 
+git add .
+git commit -m "Add all the files"
+git staus
+git status
+git config --global user.name "Pratapareddi"
+git config --global user.email "pratap.reddi99@gmail.com"
+git list
+git config --global list
+git config --global --list
+git add .
+git status
+git commit -m "Initial Docker Compose"
+git branch
+git remote add origin https://github.com/Pratapreddi/Docker-Compose.git
+git remote -v
+git push -u origin main
+ls
+clear
+git add .
 git push -u origin main
