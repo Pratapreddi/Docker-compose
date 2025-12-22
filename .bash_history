@@ -1,30 +1,3 @@
-systemctl status httpd
-systemctl start httpd
-systemctl status httpd
-systemctl disable httpd
-systemctl status httpd
-systemctl stop httpd
-clear
-su ec2-user
-exit
-visudoer
-visudo
-su - ec2-user
-su - ec2-user
-sudo hostnamectl set-hostname Server
-hostname
-reboot
-docker --version
-dnf install docker -y
-docker --version
-systemctl enable docker
-systemctl start docker
-systemctl status docker
-ls
-clear
-docker images
-docker --version
-docker ps
 docker ps =a
 docker ps -a
 docker images
@@ -997,4 +970,31 @@ git push -u origin main
 ls
 clear
 git add .
+git push -u origin main
+ssh-keygen -t rsa -b 4096 -C "pratap.reddi99@gmail.com"
+ls
+cat ~/.ssh/id_ed25519.pub
+cd /
+ls
+cd ssh
+cd cd ..
+cd
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+clear
+ssh-keygen -t ed25519 -C "pratapreddi@gmail.com"
+ls ~/.ssh
+cat idid_ed25519.pub
+cat id_ed25519.pub
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+git push -u origin main
+git remote -v
+git remote remove origin
+git remote add origin git@github.com:Pratapreddi/Docker-Compose.git
+git remote -v
+git status
+git add .
+git commit -m "Add all the file again"
+git branch -M main
 git push -u origin main

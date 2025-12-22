@@ -1,0 +1,11 @@
+# SSH keys
+.ssh/
+
+# Docker binaries
+.docker/
+
+# Env files
+.env
+
+# OS files
+*.log
