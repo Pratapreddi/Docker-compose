@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  web:
+    build: ./web
+    container_name: my_web
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    container_name: my_db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: myappdb
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
+
