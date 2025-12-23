@@ -1,23 +1,3 @@
-docker ps =a
-docker ps -a
-docker images
-docker pull nginx
-docker ps
-docker ps -a
-docker images
-docker run -d --name mynginx nginx
-docker images
-docker ps
-docker ps -a
-docker run -d --name web -p 8080:80 server
-docker run -d --name web -p 8080:80 nginx
-docker ps
-docker images
-docker ps
-docker ps -a
-docker stop web
-docker ps -a
-docker ;ogs
 docker logs
 docker log web
 docker logs web
@@ -997,4 +977,24 @@ git status
 git add .
 git commit -m "Add all the file again"
 git branch -M main
+git push -u origin main
+git rm --cached -r .ssh
+git rm --cached -r .docker
+nano .gitignore
+git add .gitignore
+git commit -m "Remove secrets and ignore sensitive files"
+git reset --soft HEAD~1
+git add .
+git commit -m "Clean repository (remove secrets)"
+git remote -v
+git remote set-url origin git@github.com:Pratapreddi/Docker-Compose.git
+git push -u origin main
+git rm --cached .ssh/id_ed25519
+git rm --cached .ssh/id_ed25519.pub
+nano .gitignore
+git add .gitignore
+git commit -m "Ignore SSH keys"
+git commit -m "Remove SSH private key from repository"
+git status
+git remote set-url origin git@github.com:Pratapreddi/Docker-Compose.git
 git push -u origin main
